@@ -6,7 +6,7 @@
 
 <p>
   <a href="https://github.com/knownasrazi"><img src="https://img.shields.io/badge/GitHub-knownasrazi-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://nazha.online"><img src="https://img.shields.io/badge/Website-nazha.online-fbbf24?style=for-the-badge&logo=googlechrome&logoColor=111827" alt="Website" /></a>
+  <a href="https://nazha.in"><img src="https://img.shields.io/badge/Website-nazha.in-fbbf24?style=for-the-badge&logo=googlechrome&logoColor=111827" alt="Website" /></a>
   <a href="https://discord.com/users/875402851986325504"><img src="https://img.shields.io/badge/Discord-Connect-fbbf24?style=for-the-badge&logo=discord&logoColor=111827" alt="Discord" /></a>
 </p>
 
@@ -21,7 +21,7 @@
 
 I'm Razi, a backend-focused developer from Kerala, India. I like turning ambitious ideas into dependable software: APIs that stay understandable, bots that stay online, and developer tools that remove repetitive work.
 
-My main project is **[Nazha](https://top.gg/bot/1124681788070055967/vote)**, a Lavalink-powered Discord music platform. I also lead **[Techlyn Developments](https://nazha.online)**, my developer studio and community for building, learning, and collaborating on useful technology.
+My main project is **[Nazha](https://top.gg/bot/1124681788070055967/vote)**, a Discord music Application I also lead **[Techlyn Developments](https://nazha.in)**, my developer studio and community for building, learning, and collaborating on useful technology.
 
 ```text
 backend engineering   ->   APIs, services, data, automation
@@ -64,7 +64,7 @@ current direction      ->   Java, Rust, systems, applied security
 Audio playback, queues, filters, and server controls built around Lavalink. The project is designed for real communities, so reliability, clear UX, and maintainable service boundaries matter as much as features.
 
 <a href="https://top.gg/bot/1124681788070055967/vote"><img src="https://img.shields.io/badge/Explore%20Nazha-fbbf24?style=for-the-badge&logo=discord&logoColor=111827" alt="Explore Nazha" /></a>
-<a href="https://nazha.online"><img src="https://img.shields.io/badge/Techlyn%20Developments-fbbf24?style=for-the-badge&logo=googlechrome&logoColor=111827" alt="Techlyn Developments" /></a>
+<a href="https://nazha.in"><img src="https://img.shields.io/badge/Techlyn%20Developments-fbbf24?style=for-the-badge&logo=googlechrome&logoColor=111827" alt="Techlyn Developments" /></a>
 
 ### Discord Monitor Bot
 
